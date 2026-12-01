@@ -1,0 +1,619 @@
+
+/* ================================
+   SAKIBFRUIT ABOUT PAGE
+================================ */
+
+:root {
+    --green: #168044;
+    --dark-green: #07552f;
+    --light-green: #e9f5e8;
+    --text: #17221c;
+    --muted: #66736b;
+    --white: #ffffff;
+    --background: #fbfcfa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--white);
+    border-bottom: 1px solid #edf1ed;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--dark-green);
+    white-space: nowrap;
+}
+
+.logo span:last-child {
+    color: var(--green);
+}
+
+.logo-leaf {
+    color: var(--green);
+    margin-right: 5px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navigation a {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--green);
+}
+
+.header-button {
+    display: inline-block;
+    background: var(--green);
+    color: var(--white);
+    padding: 11px 18px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.header-button:hover {
+    background: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+
+/* ABOUT HERO */
+
+.about-hero {
+    padding: 95px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    background: var(--light-green);
+    overflow: hidden;
+}
+
+.about-hero-content {
+    max-width: 570px;
+}
+
+.about-label,
+.section-label {
+    display: inline-block;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.about-hero h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.15;
+    font-weight: 800;
+    color: var(--dark-green);
+    margin-bottom: 23px;
+}
+
+.about-hero h1 span,
+.story-content h2 span,
+.section-heading h2 span,
+.approach-content h2 span,
+.about-cta h2 span {
+    color: var(--green);
+}
+
+.about-hero-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--muted);
+    max-width: 490px;
+    margin-bottom: 30px;
+}
+
+.about-button,
+.about-cta-button {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 7px;
+    background: var(--green);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.about-button:hover,
+.about-cta-button:hover {
+    background: var(--dark-green);
+    transform: translateY(-3px);
+}
+
+.about-hero-image {
+    width: 100%;
+    height: 410px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--white);
+    box-shadow: 0 15px 40px rgba(7, 85, 47, 0.1);
+}
+
+.about-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* OUR STORY */
+
+.our-story {
+    padding: 100px 8%;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 75px;
+    background: var(--white);
+}
+
+.story-image {
+    height: 430px;
+    background: var(--light-green);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.6s ease;
+}
+
+.story-image:hover img {
+    transform: scale(1.06);
+}
+
+.story-content h2,
+.approach-content h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.25;
+    color: var(--dark-green);
+    margin-bottom: 22px;
+}
+
+.story-content p,
+.approach-content p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+    padding: 0 15px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.25;
+    color: var(--dark-green);
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+
+/* MISSION AND VISION */
+
+.mission-vision {
+    padding: 100px 8%;
+    background: var(--background);
+}
+
+.mission-vision-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.mission-card,
+.vision-card {
+    padding: 40px;
+    border-radius: 16px;
+    background: var(--white);
+    border: 1px solid #e9eee9;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.mission-card:hover,
+.vision-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(7, 85, 47, 0.08);
+}
+
+.mission-icon,
+.vision-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.mission-card h3,
+.vision-card h3 {
+    font-size: 22px;
+    color: var(--dark-green);
+    margin-bottom: 15px;
+}
+
+.mission-card p,
+.vision-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* WHAT WE OFFER */
+
+.what-we-offer {
+    padding: 100px 8%;
+    background: var(--white);
+}
+
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 23px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.offer-card {
+    padding: 30px 23px;
+    border: 1px solid #e9eee9;
+    border-radius: 14px;
+    background: var(--background);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(7, 85, 47, 0.08);
+}
+
+.offer-icon {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.offer-card h3 {
+    font-size: 18px;
+    color: var(--dark-green);
+    margin-bottom: 12px;
+}
+
+.offer-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.offer-card a {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--green);
+}
+
+.offer-card a:hover {
+    color: var(--dark-green);
+}
+
+
+/* OUR APPROACH */
+
+.our-approach {
+    padding: 100px 8%;
+    background: var(--light-green);
+    text-align: center;
+}
+
+.approach-content {
+    max-width: 760px;
+    margin: auto;
+}
+
+.approach-content p {
+    max-width: 700px;
+    margin: 0 auto 18px;
+}
+
+
+/* CLOSING CTA */
+
+.about-cta {
+    padding: 95px 8%;
+    text-align: center;
+    background: var(--white);
+}
+
+.about-cta h2 {
+    font-size: clamp(32px, 4vw, 45px);
+    line-height: 1.25;
+    color: var(--dark-green);
+    margin-bottom: 18px;
+}
+
+.about-cta p {
+    max-width: 550px;
+    margin: 0 auto 28px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* FOOTER */
+
+.footer {
+    padding: 55px 8% 25px;
+    background: #f0f7f0;
+    text-align: center;
+}
+
+.footer-logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--dark-green);
+}
+
+.footer-logo span {
+    color: var(--green);
+}
+
+.footer > p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 28px 0;
+}
+
+.footer-links a {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--green);
+}
+
+.footer .copyright {
+    padding-top: 20px;
+    border-top: 1px solid #dfe9df;
+    font-size: 11px;
+}
+
+
+/* HERO ANIMATIONS */
+
+@keyframes aboutFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aboutFadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.about-label {
+    animation: aboutFadeUp 1.1s ease both;
+}
+
+.about-hero-content h1 {
+    animation: aboutFadeUp 1.2s ease 0.15s both;
+}
+
+.about-hero-content p {
+    animation: aboutFadeUp 1.2s ease 0.3s both;
+}
+
+.about-button {
+    animation: aboutFadeUp 1.2s ease 0.45s both;
+}
+
+.about-hero-image {
+    animation: aboutFadeRight 1.3s ease 0.2s both;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+
+    .header {
+        padding: 20px 4%;
+    }
+
+    .navigation {
+        gap: 14px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .offer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 5%;
+    }
+
+    .navigation {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 13px 18px;
+    }
+
+    .header-actions {
+        display: none;
+    }
+
+    .about-hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 35px;
+    }
+
+    .about-hero-image {
+        height: 300px;
+    }
+
+    .our-story {
+        grid-template-columns: 1fr;
+        padding: 70px 7%;
+        gap: 35px;
+    }
+
+    .story-image {
+        height: 300px;
+    }
+
+    .mission-vision {
+        padding: 70px 7%;
+    }
+
+    .mission-vision-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .what-we-offer {
+        padding: 70px 7%;
+    }
+
+    .our-approach {
+        padding: 70px 7%;
+    }
+
+    .about-cta {
+        padding: 70px 7%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 11px;
+    }
+
+    .about-hero h1 {
+        font-size: 36px;
+    }
+
+    .about-hero-image {
+        height: 240px;
+    }
+
+    .story-image {
+        height: 250px;
+    }
+
+    .mission-card,
+    .vision-card {
+        padding: 28px 23px;
+    }
+
+    .offer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+}
